@@ -11,4 +11,4 @@ int main()
     printf("6. Mathematics for science.\n");
     printf("7. Communication and information literacy skills.\n");
     return 0;
-}=
+}
